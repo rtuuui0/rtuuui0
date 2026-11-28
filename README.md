@@ -37,5 +37,5 @@
 
 ### 📫 联系与交流
 
-- **Email:** `rtuuui567@gmail.com`
+- **Email:** `rtuuui.wu@outlook.com`
 - **Focus:** 嵌入式系统 · 机电一体化原型 · 光电自动化控制
